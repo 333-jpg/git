@@ -1,21 +1,63 @@
-# Windows
-Thumbs.db
-Desktop.ini
-$RECYCLE.BIN/
+# ================= 密钥与凭据（绝对不要提交）=================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.secret
+credentials.json
+secrets.json
+client_secret*.json
+serviceAccountKey*.json
+.npmrc
+.netrc
+.aws/
+.ssh/
+*.kdbx
 
-# 编辑器
+# ================= 依赖目录 =================
+node_modules/
+bower_components/
+.pnpm-store/
+.yarn/cache/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ================= 构建产物与日志 =================
+dist/
+build/
+out/
+target/
+obj/
+bin/Debug/
+bin/Release/
+*.o
+*.obj
+*.class
+*.log
+logs/
+
+# ================= 编辑器与系统文件 =================
 .vscode/
 .idea/
 *.swp
 *.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
 
-# 依赖与构建产物
-node_modules/
-dist/
-build/
-out/
-*.log
-
-# 本地环境变量
-.env
-.env.local
+# ================= 临时文件 =================
+*.tmp
+*.bak
+*.orig
+*.rej
